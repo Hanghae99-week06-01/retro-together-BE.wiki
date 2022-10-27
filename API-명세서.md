@@ -36,9 +36,18 @@
 ## like
 | Posts | Descriptions |
 |--|--|
-| **POST** /api/auth/post/like | [게시글 좋아요 등록](#게시글 좋아요 등록-get-apiauthcommentcommentid) | 
-| **POST** /api/auth/postComment/like | [댓글 좋아요 등록]((#댓글 좋아요 등록-get-apiauthcommentcommentid) | 
+| **POST** /api/auth/post/like | [게시글 좋아요 등록](#전체글수정-put-apiauthcommentcommentid) | 
+| **POST** /api/auth/postComment/like | [댓글 좋아요 등록](#전체글수정-put-apiauthcommentcommentid) | 
 
+## mypage
+| Posts | Descriptions |
+|--|--|
+| **GET** /api/auth/mypage | [마이페이지](#마이페이지-get-apiauthcommentcommentid) | 
+
+## imageUpload
+| Posts | Descriptions |
+|--|--|
+| **POST** /api/auth/image | [이미지업로드](#이미지업로드-get-apiauthcommentcommentid) | 
 
 ### 회원가입 POST /api/member/signup
 - 프론트에서 이메일, 비밀번호, 이름을 보내줍니다.
