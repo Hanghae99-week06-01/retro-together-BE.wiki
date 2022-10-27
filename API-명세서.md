@@ -1,7 +1,7 @@
 ## apis
-| 멤버 | 포스트 | 댓글 | 
-| :--------: | :--------: | :--------: |
-| [member](#member) | [post](#post) | [comment](#comment) | 
+| 멤버 | 포스트 | 댓글 | 게시글 좋아요 | 댓글 좋아요 | 태그 |
+| :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
+| [member](#member) | [post](#post) | [comment](#comment) | [postLike](#postLike) | [postCommentLike](#postCommentLike) |[tag](#tag) |
 
 ---
 
