@@ -24,6 +24,21 @@
 | **DELETE** /api/auth/post/{id} | [게시글 삭제](#전체글삭제-delete-apiauthpostid) | 
 
 ---
+## Comment 
+| Posts | Descriptions |
+|--|--|
+| **POST** /api/auth/comment | [댓글 등록](#댓글등록-post-apiauthcomment) | 
+| **POST** /api/auth/comment/{comment_id} | [대댓글 등록](#상세글조회-get-apiauthcommentcommentid) | 
+| **DELETE** /api/auth/comment/{comment_id} | [댓글 삭제](#전체글작성-post-apiauthcommentcommentid) | 
+| **PUT** /api/auth/comment/{comment_id} | [댓글 수정](#전체글수정-put-apiauthcommentcommentid) | 
+| **GET** /api/comment/{post_id} | [댓글 조회](#전체글삭제-delete-apicommentpostid) | 
+
+## like
+| Posts | Descriptions |
+|--|--|
+| **POST** /api/auth/post/like | [게시글 좋아요 등록](#게시글 좋아요 등록-get-apiauthcommentcommentid) | 
+| **POST** /api/auth/postComment/like | [댓글 좋아요 등록]((#댓글 좋아요 등록-get-apiauthcommentcommentid) | 
+
 
 ### 회원가입 POST /api/member/signup
 - 프론트에서 이메일, 비밀번호, 이름을 보내줍니다.
